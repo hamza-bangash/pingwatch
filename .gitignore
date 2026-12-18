@@ -18,7 +18,29 @@
 *.zip
 *.tar.gz
 *.rar
+# ...but keep the Gradle wrapper jar, ./gradlew needs it on a fresh clone
+!gradle/wrapper/gradle-wrapper.jar
 
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Build output and Gradle cache
+build/
+.gradle/
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+*.json.key
+credentials*.json
+*-key.json
+*.pem
+secret.yaml
